@@ -1,16 +1,14 @@
-## Hi there 👋
+```html
+<h1> \\ Hello World! My name is Gabriel // </h1>
+```
 
-<!--
-**Gabriel-Britoo/Gabriel-Britoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div>
+  <img align="right" width="50%" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Britoo&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" / >
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <h3>Sobre mim</h3>
+  <p align="justify">
+    Atualmente cursando Banco de Dados na FATEC São José dos Campos. Busco evoluir constantemente na área, 
+    desenvolvendo novas habilidades, me aprofundando em tecnologias voltadas para a análise de dados, e criando 
+    projetos para trabalhar e registrar meu aprendizado.
+  </p>
+</div>
